@@ -1,56 +1,56 @@
 We provide a social network designed to effectively support people with important information and allow them to know about their friends and family in case of natural disasters like earthquake, tsunami, tornado, wildfire, etc.
 
 # Technical Constraints
-App server is deployed on a cloud platform, Heroku.
-Clients connect to the app server via their computer or mobile phone browsers.
-Use Angular for the front-end, Node.js with express and PostgreSQL database for the back-end.
-System has a RESTful API - should function with and without UI
-System supports real-time dynamic updates
+App server is deployed on a cloud platform, Heroku. 
+Clients connect to the app server via their computer or mobile phone browsers. 
+Use Angular for the front-end, Node.js with express and PostgreSQL database for the back-end. 
+System has a RESTful API - should function with and without UI. 
+System supports real-time dynamic updates. 
+ 
+# High-Level Functional Requirements  
+A Citizen can join the community by providing a username and password, or other optional information. The Citizen is added to the ESN directory. He can see himself listed in the directory, along with other citizens. 
+A Citizen can share her status. 
+A Citizen can post a message on a public wall (visible to everyone in the community). 
+A Citizen can chat privately with another Citizen. 
+A Citizen can search for any information stored in the system.  
+The Coordinator can post a public announcement. 
+The Administrator can change the profile information related to a user. 
 
-# High-Level Functional Requirements 
-A Citizen can join the community by providing a username and password, or other optional information. The Citizen is added to the ESN directory. He can see himself listed in the directory, along with other citizens.
-A Citizen can share her status.
-A Citizen can post a message on a public wall (visible to everyone in the community).
-A Citizen can chat privately with another Citizen.
-A Citizen can search for any information stored in the system. 
-The Coordinator can post a public announcement.
-The Administrator can change the profile information related to a user.
+# Responsibilities of Main Components 
+models: encapsulate data and behavior for entities of the system, main models are node.js. 
+controllers:  accepts user interaction and control flow by send it to corresponding components. 
+views: subscribe to model and update front-end layout according to information received. 
 
-# Responsibilities of Main Components
-models: encapsulate data and behavior for entities of the system, main models are node.js.
-controllers:  accepts user interaction and control flow by send it to corresponding components.
-views: subscribe to model and update front-end layout according to information received.
+# Modules Design 
+## Join Community 
+### ➢Analysis Classes 
+➢Entity Classes 
+      ○	User 
+➢Boundary Classes 
+      ○	JoinCommunityInterface 
+➢Control Classes 
+      ○	JoinCommunityController 
+➢Mapping 
+**Analysis Class:**	Implementation element 
+**JoinCommunityInterface:**	public/javascripts/joinCommunity.js 
+**JoinCommunityController:**	routes/JoinCommunityController.js 
+**User:**	models/Users.js 
 
-# Modules Design
-## Join Community
-### ➢Analysis Classes
-➢Entity Classes
-      ○	User
-➢Boundary Classes
-      ○	JoinCommunityInterface
-➢Control Classes
-      ○	JoinCommunityController
-➢Mapping
-**Analysis Class:**	Implementation element
-**JoinCommunityInterface:**	public/javascripts/joinCommunity.js
-**JoinCommunityController:**	routes/JoinCommunityController.js
-**User:**	models/Users.js
+## Chat Publicly 
+###➢	Analysis Classes 
+➢Entity Classes 
+     ○ Message 
+➢	Boundary Classes 
+     ○ ChatPubliclyInterface 
+➢	Control Classes 
+     ○ ChatPubliclyController 
 
-## Chat Publicly
-###➢	Analysis Classes
-➢Entity Classes
-     ○ Message
-➢	Boundary Classes
-     ○ ChatPubliclyInterface
-➢	Control Classes
-     ○ ChatPubliclyController
-
-### ➢	Mapping
-**Analysis Class:**   Implementation element
-**ChatPubliclyInterface:**	public/javascripts/chatPublicly.js
-**ChatPubliclyController:**	ChatPubliclyController.js
-**Message:**	models/Messages.js
-
+### ➢	Mapping 
+**Analysis Class:**   Implementation element 
+**ChatPubliclyInterface:**	public/javascripts/chatPublicly.js  
+**ChatPubliclyController:**	ChatPubliclyController.js 
+**Message:**	models/Messages.js 
+ 
 # Database:
 CREATE TABLE users (
   id SERIAL PRIMARY KEY,
