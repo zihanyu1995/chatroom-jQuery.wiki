@@ -17,9 +17,9 @@ The Coordinator can post a public announcement.
 The Administrator can change the profile information related to a user.  
 
 # Responsibilities of Main Components  
-models: encapsulate data and behavior for entities of the system, main models are node.js.  
-controllers:  accepts user interaction and control flow by send it to corresponding components.  
-views: subscribe to model and update front-end layout according to information received.  
+**Models:** encapsulate data and behavior for entities of the system, main models are node.js.  
+**Controllers:**  accepts user interaction and control flow by send it to corresponding components.  
+**Views: **subscribe to model and update front-end layout according to information received.  
 
 # Modules Design  
 ## Join Community  
