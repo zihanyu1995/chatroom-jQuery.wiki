@@ -102,5 +102,5 @@ Before: We have implemented the features regarding public chatting, making frien
  
 This week: We implements other functions like private chatting, posting the announcements.
 
-Next week: We will change the front-end form the jQuery to Angular 4.
+Next week: We will change the front-end framework from the jQuery to Angular 4.
 
