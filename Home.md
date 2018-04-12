@@ -97,3 +97,10 @@ CREATE TABLE statusChangeHistory (
   sendtime TEXT  
 );  
   
+# Milestone (04/06 ~ 04/13)
+Before: We have implemented the features regarding public chatting, making friends and show friend status for each user.
+ 
+This week: We implements other functions like private chatting, posting the announcements.
+
+Next week: We will change the front-end form the jQuery to Angular 4.
+
