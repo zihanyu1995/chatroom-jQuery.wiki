@@ -98,9 +98,9 @@ CREATE TABLE statusChangeHistory (
 );  
   
 # Milestone (04/06 ~ 04/13)
-Before: We have implemented the features regarding public chatting, making friends and show friend status for each user.
- 
-This week: We implements other functions like private chatting, posting the announcements.
-
-Next week: We will change the front-end framework from the jQuery to Angular 4.
+Before: We have implemented the features regarding public chatting, making friends and show friend status for each user. And design databases for all the functions.   
+   
+This week: We implements other functions like private chatting, posting the announcements, map.  
+   
+Next week: We will change the front-end framework from the jQuery to Angular.  
 
