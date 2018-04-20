@@ -112,11 +112,14 @@ Sixth week: Design database.
   
 Seventh week: Add new function like private chating and friend status.  
   
-Eighth week: Deploy it on the heroku and add session to store user information. Bug fix.    
-    
 Before: We have implemented the features regarding public chatting, making friends and show friend status for each user. And design databases for all the functions.   
+  
+This week: Deploy it on the heroku and add session to store user information. Add foreign key and some other constraints to database. Bug fix. Draw squence diagram and class diagram.   
+    
+
    
 Next week: Test and prepare for presentation.  
+  
 ![](https://github.com/zihanyu1995/chatroom/blob/master/doc/WX20180413-130312@2x.png?raw=true)
 ![](https://github.com/zihanyu1995/chatroom/blob/master/doc/1.png?raw=true)
 ![](https://github.com/zihanyu1995/chatroom/blob/master/doc/2.png?raw=true)
