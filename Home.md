@@ -98,11 +98,23 @@ CREATE TABLE statusChangeHistory (
 );  
   
 # Milestone (15/02 ~ 13/04)
-First week: Design 
-
+First week: Designed the title and technology of the project.  
+  
+Second week: Learn about related framework and languages.
+  
+Third week: Design backend part of login, register.  
+  
+Fourth week: Design backend part of chating and annoucement, frontend part of login and chating.  
+  
+Fifth week: Design frontend.  
+  
+Sixth week: Design database.  
+  
+Seventh week: Add new function like private chating and friend status.  
+  
+Eighth week: Deploy it on the heroku and add session to store user information. Bug fix.    
+    
 Before: We have implemented the features regarding public chatting, making friends and show friend status for each user. And design databases for all the functions.   
    
-This week: We implements other functions like private chatting, posting the announcements, map.  
-   
-Next week: We will change the front-end framework from the jQuery to Angular.  
+Next week: Test and prepare for presentation.  
 
