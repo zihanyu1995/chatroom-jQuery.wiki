@@ -117,4 +117,4 @@ Eighth week: Deploy it on the heroku and add session to store user information. 
 Before: We have implemented the features regarding public chatting, making friends and show friend status for each user. And design databases for all the functions.   
    
 Next week: Test and prepare for presentation.  
-
+![](https://github.com/zihanyu1995/chatroom/blob/master/doc/WX20180413-130312@2x.png?raw=true)
