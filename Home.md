@@ -114,7 +114,7 @@ Seventh week: Add new function like private chating and friend status.
   
 Before: We have implemented the features regarding public chatting, making friends and show friend status for each user. And design databases for all the functions.   
   
-This week: Deploy it on the heroku and add session to store user information. Add foreign key and some other constraints to database. Bug fix. Draw squence diagram and class diagram.   
+This week: Deploy it on the heroku. Add foreign key and some other constraints to database. Bug fix. Draw squence diagram and class diagram.   
     
 
    
