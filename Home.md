@@ -97,7 +97,9 @@ CREATE TABLE statusChangeHistory (
   sendtime TEXT  
 );  
   
-# Milestone (04/06 ~ 04/13)
+# Milestone (15/02 ~ 13/04)
+First week: Design 
+
 Before: We have implemented the features regarding public chatting, making friends and show friend status for each user. And design databases for all the functions.   
    
 This week: We implements other functions like private chatting, posting the announcements, map.  
