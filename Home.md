@@ -118,3 +118,5 @@ Before: We have implemented the features regarding public chatting, making frien
    
 Next week: Test and prepare for presentation.  
 ![](https://github.com/zihanyu1995/chatroom/blob/master/doc/WX20180413-130312@2x.png?raw=true)
+![](https://github.com/zihanyu1995/chatroom/blob/master/doc/1.png?raw=true)
+![](https://github.com/zihanyu1995/chatroom/blob/master/doc/1.png?raw=true)
