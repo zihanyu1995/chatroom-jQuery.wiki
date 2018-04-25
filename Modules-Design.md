@@ -7,7 +7,7 @@
 ➢Control Classes  
       ○	JoinCommunityController  
   
-➢Mapping  
+### ➢Mapping  
 **Analysis Class:**	Implementation element  
 **JoinCommunityInterface:**	public/javascripts/joinCommunity.js  
 **JoinCommunityController:**	routes/JoinCommunityController.js  
