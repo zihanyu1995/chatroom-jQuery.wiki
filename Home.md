@@ -1,5 +1,5 @@
 We provide a social network designed to effectively support people with important information and allow them to know about their friends and family in case of natural disasters like earthquake, tsunami, tornado, wildfire, etc.
-
+[Technical Constraints](https://github.com/zihanyu1995/chatroom/wiki/Technical-Constraints)
 # Technical Constraints
 App server is deployed on a cloud platform, Heroku.  
 Clients connect to the app server via their computer or mobile phone browsers.  
