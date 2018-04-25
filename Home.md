@@ -1,13 +1,6 @@
 We provide a social network designed to effectively support people with important information and allow them to know about their friends and family in case of natural disasters like earthquake, tsunami, tornado, wildfire, etc.  
-## [Technical Constraints](https://github.com/zihanyu1995/chatroom/wiki/Technical-Constraints)
-# Technical Constraints
-App server is deployed on a cloud platform, Heroku.  
-Clients connect to the app server via their computer or mobile phone browsers.  
-Use Angular for the front-end, Node.js with express and PostgreSQL database for the back-end. 
-System has a RESTful API - should function with and without UI. 
-System supports real-time dynamic updates. 
- 
-# High-Level Functional Requirements  
+## [Technical Constraints](https://github.com/zihanyu1995/chatroom/wiki/Technical-Constraints)  
+# [High-Level Functional Requirements](https://github.com/zihanyu1995/chatroom/wiki/High-Level-Functional-Requirements)  
 A Citizen can join the community by providing a username and password, or other optional information. The Citizen is added to the ESN directory. He can see himself listed in the directory, along with other citizens.  
 A Citizen can share her status.  
 A Citizen can post a message on a public wall (visible to everyone in the community).  
