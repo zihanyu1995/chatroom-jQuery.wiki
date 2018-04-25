@@ -5,4 +5,4 @@ We provide a social network designed to effectively support people with importan
 ## [Modules Design](https://github.com/zihanyu1995/chatroom/wiki/Modules-Design)  
 ## [Database](https://github.com/zihanyu1995/chatroom/wiki/Database)    
 ## [Milestone](https://github.com/zihanyu1995/chatroom/wiki/Milestone-(15-02-~-25-04))  
-##[Squence and Class diagram](https://github.com/zihanyu1995/chatroom/wiki/Squence-and-Class-diagram) 
+## [Squence and Class diagram](https://github.com/zihanyu1995/chatroom/wiki/Squence-and-Class-diagram) 
